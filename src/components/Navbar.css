@@ -1,0 +1,98 @@
+
+.navbar {
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 2px solid #ccc;
+  position: fixed;
+  width: 100%;
+  height: 54px;
+  top: 80px; /* Adjust this value based on your header height */
+  left: 0;
+  right: 0;
+  z-index: 40;
+}
+
+
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow-x: auto visible;
+}
+
+.nav-list li {
+  padding: 15px 20px;
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+}
+
+.nav-list li:hover {
+  color: #1c191a;
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  display: none;
+  z-index: 40;
+}
+
+.nav-list li:hover .submenu {
+  display: block;
+}
+
+.submenu-content {
+  display: flex;
+  gap: 18px;
+  padding: 15px;
+}
+
+/* .submenu-column {
+  min-width: 10px;
+} */
+
+.submenu-column h4 {
+  color: #a902db;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.submenu-column p {
+  margin: 5px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.submenu-column p:hover {
+  color: #6a1982;
+}
+
+
+.submenu-link {
+  display: block;
+  padding: 5px 0;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.submenu-link:hover {
+  color: #f43397;
+}
+
+
+
+
+
+
+
